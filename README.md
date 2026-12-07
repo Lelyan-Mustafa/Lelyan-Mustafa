@@ -121,7 +121,7 @@ https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship
 - Software Architecture
 - System Design
 - Git & GitHub Best Practices
-- CCNA (Networking)
+
 
 ---
 
