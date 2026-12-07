@@ -17,9 +17,6 @@ Software Engineering graduate from Amman, Jordan. I enjoy building things people
 ### [Smart Campus](https://github.com/Lelyan-Mustafa/smart-campus)
 My graduation project. A mobile app for university attendance and campus services with separate student and instructor accounts, built with React Native, Expo and Firebase.
 
-### [Midnight 2027](https://github.com/Lelyan-Mustafa/Midnight2027)
-A calm, cinematic countdown to 2027 made with plain HTML, CSS and JavaScript. Canvas-based stars, snow and fireworks, with no frameworks.
-
 ### [Eskadenia Web Development Internship](https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship)
 Documentation of my internship at Eskadenia Software, where I got hands-on experience with C#, ASP.NET Core Web API, RESTful APIs and database CRUD operations.
 
