@@ -1,11 +1,8 @@
 # Hi, I'm Lelyan Mustafa 👋
 
-Software Engineering graduate passionate about building reliable software, solving real-world problems, and continuously learning new technologies.
+Software Engineer passionate about building reliable applications, solving real-world problems, and continuously learning new technologies.
 
-I have hands-on experience developing backend applications with **C# and ASP.NET Core Web API**, building mobile applications with **React Native**, designing RESTful APIs, and working with SQL and Firebase.
-
-I'm currently seeking an entry-level **Software Engineer**, **Backend Developer**, or **QA Engineer** opportunity where I can contribute, learn, and grow.
-
+I enjoy working across backend development, mobile applications, APIs, and software engineering, turning ideas into practical and maintainable solutions.
 ---
 
 ## 🛠 Tech Stack
