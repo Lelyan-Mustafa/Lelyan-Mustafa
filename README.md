@@ -1,114 +1,133 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=4EA1FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Lelyan+Mustafa+%F0%9F%91%8B;Software+Engineer;Backend+Developer;Building+Real-World+Projects;Always+Learning+Something+New" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=30&duration=3500&pause=1000&color=4EA1FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Lelyan+Mustafa+%F0%9F%91%8B;Software+Engineer;Backend+Developer;Mobile+App+Developer;Building+Real-World+Projects;Always+Learning+Something+New" />
 </p>
 
-# Hi, I'm Lelyan Mustafa 👋
-
-Software Engineer passionate about building reliable applications, solving real-world problems, and continuously learning new technologies.
-
-I enjoy designing and developing backend services, mobile applications, and APIs, turning ideas into practical, scalable, and maintainable software.
-
----
-
-## 📊 GitHub Stats
+<h1 align="center">Hi, I'm Lelyan Mustafa 👋</h1>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Lelyan-Mustafa&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lelyan-Mustafa&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
+Software Engineer passionate about building reliable applications, solving real-world problems, and continuously learning new technologies.
+</p>
+
+<p align="center">
+I enjoy designing and developing backend services, mobile applications, and APIs, turning ideas into practical, scalable, and maintainable software.
 </p>
 
 ---
 
-## 🛠 Tech Stack
+# 🛠 Tech Stack
 
-### Languages
+### 💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=cs,java,cpp,js,ts" />
+<img src="https://skillicons.dev/icons?i=cs,java,cpp,js,ts"/>
 </p>
 
-### Backend
+### ⚙️ Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=dotnet" />
+<img src="https://skillicons.dev/icons?i=dotnet"/>
 </p>
 
 - ASP.NET Core Web API
 - RESTful APIs
 - Entity Framework Core
+- SQL Server
 - LINQ
 - JWT Authentication
+- Dependency Injection
 
-### Mobile
+### 📱 Mobile
 
 <p>
-<img src="https://skillicons.dev/icons?i=react" />
+<img src="https://skillicons.dev/icons?i=react"/>
 </p>
 
 - React Native
 - Expo
 
-### Databases
+### 🗄 Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=firebase,mysql" />
+<img src="https://skillicons.dev/icons?i=firebase,mysql"/>
 </p>
 
 - SQL Server
 - Firebase
 
-### Testing
+### 🧪 Testing
 
 - Postman
 - API Testing
 
-### Tools
+### 🧰 Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,html,css" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,html,css"/>
 </p>
 
-### Software Engineering
+### 📚 Software Engineering
 
 - Object-Oriented Programming (OOP)
 - Software Development Life Cycle (SDLC)
 - CRUD Operations
+- REST API Design
+
+---
+
+# 🚀 Featured Projects
+
+## 🎓 Smart Campus
+
+Cross-platform mobile application developed as a graduation project to simplify university services through dedicated student and instructor portals.
+
+**Tech Stack**
+
+- React Native
+- Expo
+- Express.js
+- Firebase
+
+🔗 Repository
+
+https://github.com/Lelyan-Mustafa/smart-campus
+
+---
+
+## 💻 Eskadenia Web Development Internship
+
+Repository showcasing the technologies, concepts, and practical experience gained during my Web Development Internship at Eskadenia Software.
+
+**Topics Covered**
+
+- ASP.NET Core Web API
+- SQL Server
+- Entity Framework Core
+- RESTful APIs
+- LINQ
 - Dependency Injection
+- JWT Authentication
+- Postman API Testing
+- Frontend Basics (HTML, CSS & JavaScript)
+
+🔗 Repository
+
+https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship
 
 ---
 
-## 🚀 Featured Projects
-
-### 🎓 Smart Campus
-
-A cross-platform mobile application developed as my graduation project to streamline campus services through dedicated student and instructor portals.
-
-**Tech Stack:** React Native • Expo • Express.js • Firebase
-
-🔗 https://github.com/Lelyan-Mustafa/smart-campus
-
----
-
-### 💻 Eskadenia Web Development Internship
-
-Hands-on training focused on backend development using ASP.NET Core Web API, SQL Server, REST APIs, Entity Framework Core, and modern software engineering practices.
-
-🔗 https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship
-
----
-
-## 🌱 Currently Learning
+# 🌱 Currently Learning
 
 - Advanced .NET
-- System Design
 - Software Architecture
+- System Design
+- Git & GitHub Best Practices
 - CCNA (Networking)
 
 ---
 
-## 📫 Connect With Me
+# 📫 Connect With Me
 
-<p align="left">
+<p>
 <a href="https://www.linkedin.com/in/lelyan-mustafa-26b248366">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -125,5 +144,5 @@ Hands-on training focused on backend development using ASP.NET Core Web API, SQL
 ---
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Lelyan-Mustafa&label=Profile%20Views&color=0e75b6&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=Lelyan-Mustafa&label=Profile%20Views&color=4EA1FF&style=flat"/>
 </p>
