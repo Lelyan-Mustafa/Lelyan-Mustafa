@@ -6,28 +6,74 @@ I enjoy designing and developing backend services, mobile applications, and APIs
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Lelyan-Mustafa&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lelyan-Mustafa&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Lelyan-Mustafa&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
 ## 🛠 Tech Stack
 
 ### Languages
-C# • Java • C++ • JavaScript • TypeScript
+
+<p>
+<img src="https://skillicons.dev/icons?i=cs,java,cpp,js,ts" />
+</p>
 
 ### Backend
-ASP.NET Core Web API • REST APIs • Entity Framework Core • SQL Server • LINQ • JWT Authentication
+
+<p>
+<img src="https://skillicons.dev/icons?i=dotnet" />
+</p>
+
+- ASP.NET Core Web API
+- RESTful APIs
+- Entity Framework Core
+- LINQ
+- JWT Authentication
 
 ### Mobile
-React Native • Expo
 
-### Database
-SQL Server • Firebase
+<p>
+<img src="https://skillicons.dev/icons?i=react" />
+</p>
+
+- React Native
+- Expo
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=firebase,mysql" />
+</p>
+
+- SQL Server
+- Firebase
 
 ### Testing
-Postman • API Testing
+
+- Postman
+- API Testing
 
 ### Tools
-Git • GitHub • Visual Studio • VS Code
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,html,css" />
+</p>
 
 ### Software Engineering
-Object-Oriented Programming • SDLC • CRUD Operations • Dependency Injection
+
+- Object-Oriented Programming (OOP)
+- Software Development Life Cycle (SDLC)
+- CRUD Operations
+- Dependency Injection
 
 ---
 
@@ -37,20 +83,23 @@ Object-Oriented Programming • SDLC • CRUD Operations • Dependency Injectio
 
 A cross-platform mobile application developed as my graduation project to streamline campus services through dedicated student and instructor portals.
 
-**Key Features**
-- Secure user authentication with Firebase
-- Student and instructor accounts
-- Attendance management
-- Frontend and backend integration
-- User-friendly and responsive interface
+#### Key Features
 
-**Tech Stack**
+- Firebase Authentication
+- Student & Instructor Accounts
+- Attendance Management
+- Frontend & Backend Integration
+- Responsive Mobile Interface
+
+#### Tech Stack
+
 - React Native
 - Expo
 - Express.js
 - Firebase
 
-🔗 Repository  
+🔗 Repository
+
 https://github.com/Lelyan-Mustafa/smart-campus
 
 ---
@@ -72,7 +121,8 @@ During the internship, I gained practical experience with:
 - API Testing with Postman
 - Frontend Basics (HTML, CSS, JavaScript)
 
-🔗 Repository  
+🔗 Repository
+
 https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship
 
 ---
@@ -82,18 +132,29 @@ https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship
 - Advanced .NET
 - System Design
 - Software Architecture
-- Git & GitHub Best Practices
 - CCNA (Networking)
 
 ---
 
 ## 📫 Connect With Me
 
-**LinkedIn**  
-https://www.linkedin.com/in/lelyan-mustafa-26b248366
+<p align="left">
+<a href="https://www.linkedin.com/in/lelyan-mustafa-26b248366">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-**GitHub**  
-https://github.com/Lelyan-Mustafa
+<a href="mailto:fedaalelyan@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-**Email**  
-fedaalelyan@gmail.com
+<a href="https://github.com/Lelyan-Mustafa">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+---
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Lelyan-Mustafa&label=Profile%20Views&color=0e75b6&style=flat"/>
+</p>
+
