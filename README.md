@@ -2,13 +2,14 @@
 
 Software Engineer passionate about building reliable applications, solving real-world problems, and continuously learning new technologies.
 
-I enjoy working across backend development, mobile applications, APIs, and software engineering, turning ideas into practical and maintainable solutions.
+I enjoy designing and developing backend services, mobile applications, and APIs, turning ideas into practical, scalable, and maintainable software.
+
 ---
 
 ## 🛠 Tech Stack
 
 ### Languages
-C# • Java • JavaScript • TypeScript • C++
+C# • Java • C++ • JavaScript • TypeScript
 
 ### Backend
 ASP.NET Core Web API • REST APIs • Entity Framework Core • SQL Server • LINQ • JWT Authentication
@@ -33,7 +34,15 @@ Object-Oriented Programming • SDLC • CRUD Operations • Dependency Injectio
 ## 🚀 Featured Projects
 
 ### 🎓 Smart Campus
-A mobile application developed as a graduation project that helps students and instructors manage campus services.
+
+A cross-platform mobile application developed as my graduation project to streamline campus services through dedicated student and instructor portals.
+
+**Key Features**
+- Secure user authentication with Firebase
+- Student and instructor accounts
+- Attendance management
+- Frontend and backend integration
+- User-friendly and responsive interface
 
 **Tech Stack**
 - React Native
@@ -41,45 +50,50 @@ A mobile application developed as a graduation project that helps students and i
 - Express.js
 - Firebase
 
-🔗 Repository:
+🔗 Repository  
 https://github.com/Lelyan-Mustafa/smart-campus
 
 ---
 
 ### 💻 Eskadenia Web Development Internship
 
-A collection of projects and documentation demonstrating my practical experience during my internship.
+Hands-on training focused on backend development using ASP.NET Core Web API, SQL Server, and modern software development practices.
 
-During the internship, I gained hands-on experience with:
+During the internship, I gained practical experience with:
 
 - ASP.NET Core Web API
-- REST APIs
+- RESTful API Development
 - Entity Framework Core
 - SQL Server
 - CRUD Operations
-- Postman API Testing
+- LINQ
 - Dependency Injection
+- JWT Authentication
+- API Testing with Postman
 - Frontend Basics (HTML, CSS, JavaScript)
 
-🔗 Repository:
+🔗 Repository  
 https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship
 
 ---
 
 ## 🌱 Currently Learning
 
-- .NET
+- Advanced .NET
 - System Design
-- Git & GitHub Best Practices
 - Software Architecture
+- Git & GitHub Best Practices
 - CCNA (Networking)
 
 ---
 
 ## 📫 Connect With Me
 
-LinkedIn
+**LinkedIn**  
 https://www.linkedin.com/in/lelyan-mustafa-26b248366
 
-Email
+**GitHub**  
+https://github.com/Lelyan-Mustafa
+
+**Email**  
 fedaalelyan@gmail.com
