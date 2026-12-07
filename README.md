@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=4EA1FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Lelyan+Mustafa+%F0%9F%91%8B;Software+Engineer;Backend+Developer;Mobile+App+Developer;Always+Learning+New+Technologies" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=4EA1FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Lelyan+Mustafa+%F0%9F%91%8B;Software+Engineer;Backend+Developer;Building+Real-World+Projects;Always+Learning+Something+New" />
 </p>
+
 # Hi, I'm Lelyan Mustafa 👋
 
 Software Engineer passionate about building reliable applications, solving real-world problems, and continuously learning new technologies.
@@ -12,12 +13,8 @@ I enjoy designing and developing backend services, mobile applications, and APIs
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Lelyan-Mustafa&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lelyan-Mustafa&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://?user=Lelyan-Mustafa&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Lelyan-Mustafa&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lelyan-Mustafa&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
 </p>
 
 ---
@@ -86,47 +83,17 @@ I enjoy designing and developing backend services, mobile applications, and APIs
 
 A cross-platform mobile application developed as my graduation project to streamline campus services through dedicated student and instructor portals.
 
-#### Key Features
+**Tech Stack:** React Native • Expo • Express.js • Firebase
 
-- Firebase Authentication
-- Student & Instructor Accounts
-- Attendance Management
-- Frontend & Backend Integration
-- Responsive Mobile Interface
-
-#### Tech Stack
-
-- React Native
-- Expo
-- Express.js
-- Firebase
-
-🔗 Repository
-
-https://github.com/Lelyan-Mustafa/smart-campus
+🔗 https://github.com/Lelyan-Mustafa/smart-campus
 
 ---
 
 ### 💻 Eskadenia Web Development Internship
 
-Hands-on training focused on backend development using ASP.NET Core Web API, SQL Server, and modern software development practices.
+Hands-on training focused on backend development using ASP.NET Core Web API, SQL Server, REST APIs, Entity Framework Core, and modern software engineering practices.
 
-During the internship, I gained practical experience with:
-
-- ASP.NET Core Web API
-- RESTful API Development
-- Entity Framework Core
-- SQL Server
-- CRUD Operations
-- LINQ
-- Dependency Injection
-- JWT Authentication
-- API Testing with Postman
-- Frontend Basics (HTML, CSS, JavaScript)
-
-🔗 Repository
-
-https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship
+🔗 https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship
 
 ---
 
@@ -160,4 +127,3 @@ https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=Lelyan-Mustafa&label=Profile%20Views&color=0e75b6&style=flat"/>
 </p>
-
