@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=4EA1FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Lelyan+Mustafa+%F0%9F%91%8B;Software+Engineer;Backend+Developer;Mobile+App+Developer;Always+Learning+New+Technologies" />
+</p>
 # Hi, I'm Lelyan Mustafa 👋
 
 Software Engineer passionate about building reliable applications, solving real-world problems, and continuously learning new technologies.
