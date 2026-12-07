@@ -53,15 +53,16 @@ https://github.com/Lelyan-Mustafa/smart-campus
 
 A collection of projects and documentation demonstrating my practical experience during my internship.
 
-Topics include:
+During the internship, I gained hands-on experience with:
 
 - ASP.NET Core Web API
 - REST APIs
 - Entity Framework Core
 - SQL Server
 - CRUD Operations
-- Postman
+- Postman API Testing
 - Dependency Injection
+- Frontend Basics (HTML, CSS, JavaScript)
 
 🔗 Repository:
 https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship
