@@ -1,25 +1,87 @@
-# Hi, I'm Lelyan 👋
+# Hi, I'm Lelyan Mustafa 👋
 
-Software Engineering graduate from Amman, Jordan. I enjoy building things people actually use, from mobile apps to backend services, and I'm currently looking for my first role as a software developer.
+Software Engineering graduate passionate about building reliable software, solving real-world problems, and continuously learning new technologies.
 
-## What I work with
+I have hands-on experience developing backend applications with **C# and ASP.NET Core Web API**, building mobile applications with **React Native**, designing RESTful APIs, and working with SQL and Firebase.
 
-**Languages:** Java · C# · TypeScript · JavaScript
+I'm currently seeking an entry-level **Software Engineer**, **Backend Developer**, or **QA Engineer** opportunity where I can contribute, learn, and grow.
 
-**Mobile & Frontend:** React Native · Expo · HTML · CSS
+---
 
-**Backend & Data:** ASP.NET Core Web API · RESTful APIs · Firebase · CRUD operations
+## 🛠 Tech Stack
 
-**Concepts:** Object-Oriented Programming · API design
+### Languages
+C# • Java • JavaScript • TypeScript • C++
 
-## Projects
+### Backend
+ASP.NET Core Web API • REST APIs • Entity Framework Core • SQL Server • LINQ • JWT Authentication
 
-### [Smart Campus](https://github.com/Lelyan-Mustafa/smart-campus)
-My graduation project. A mobile app for university attendance and campus services with separate student and instructor accounts, built with React Native, Expo and Firebase.
+### Mobile
+React Native • Expo
 
-### [Eskadenia Web Development Internship](https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship)
-Documentation of my internship at Eskadenia Software, where I got hands-on experience with C#, ASP.NET Core Web API, RESTful APIs and database CRUD operations.
+### Database
+SQL Server • Firebase
 
-## Get in touch
+### Testing
+Postman • API Testing
 
-[LinkedIn](https://www.linkedin.com/in/lelyan-mustafa-26b248366) · [Email](mailto:fedaalelyan@gmail.com)
+### Tools
+Git • GitHub • Visual Studio • VS Code
+
+### Software Engineering
+Object-Oriented Programming • SDLC • CRUD Operations • Dependency Injection
+
+---
+
+## 🚀 Featured Projects
+
+### 🎓 Smart Campus
+A mobile application developed as a graduation project that helps students and instructors manage campus services.
+
+**Tech Stack**
+- React Native
+- Expo
+- Express.js
+- Firebase
+
+🔗 Repository:
+https://github.com/Lelyan-Mustafa/smart-campus
+
+---
+
+### 💻 Eskadenia Web Development Internship
+
+A collection of projects and documentation demonstrating my practical experience during my internship.
+
+Topics include:
+
+- ASP.NET Core Web API
+- REST APIs
+- Entity Framework Core
+- SQL Server
+- CRUD Operations
+- Postman
+- Dependency Injection
+
+🔗 Repository:
+https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship
+
+---
+
+## 🌱 Currently Learning
+
+- .NET
+- System Design
+- Git & GitHub Best Practices
+- Software Architecture
+- CCNA (Networking)
+
+---
+
+## 📫 Connect With Me
+
+LinkedIn
+https://www.linkedin.com/in/lelyan-mustafa-26b248366
+
+Email
+fedaalelyan@gmail.com
