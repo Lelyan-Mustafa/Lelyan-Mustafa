@@ -111,7 +111,7 @@ Repository showcasing the technologies, concepts, and practical experience gaine
 
 🔗 Repository
 
-https://github.com/Lelyan-Mustafa/ESKADENIA-Web-Development-Internship
+https://github.com/Lelyan-Mustafa/eskadenia-web-development-internship
 
 ---
 
