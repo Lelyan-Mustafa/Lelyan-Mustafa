@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=30&duration=3500&pause=1000&color=4EA1FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Lelyan+Mustafa+%F0%9F%91%8B;Software+Engineer;Backend+Developer;Mobile+App+Developer;Building+Real-World+Projects;Always+Learning+Something+New" />
 </p>
 
-<h1 align="center">Hi, I'm Lelyan Mustafa 👋</h1>
+<h1 align="center">Hi, I'm Lelyan Mustafa </h1>
 
 <p align="center">
 Software Engineer passionate about building reliable applications, solving real-world problems, and continuously learning new technologies.
@@ -48,7 +48,7 @@ I enjoy designing and developing backend services, mobile applications, and APIs
 ### 🗄 Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=firebase,mysql"/>
+<img src="https://skillicons.dev/icons?i=firebase"/>
 </p>
 
 - SQL Server
