@@ -75,7 +75,23 @@ I enjoy designing and developing backend services, mobile applications, and APIs
 ---
 
 # 🚀 Featured Projects
+## 💰 Jam3iyah API
 
+Backend REST API for organizing monthly savings circles, with JWT authentication, automatic rounds and payments generation, an overdue report, and unit tests.
+
+**Tech Stack**
+
+- ASP.NET Core
+- Entity Framework Core
+- SQL Server
+- JWT
+- xUnit
+
+🔗 Repository
+
+[https://github.com/Lelyan-Mustafa/jam3iyah-api](https://github.com/Lelyan-Mustafa/jam3iyah-api)
+
+---
 ## 🎓 Smart Campus
 
 Cross-platform mobile application developed as a graduation project to simplify university services through dedicated student and instructor portals.
